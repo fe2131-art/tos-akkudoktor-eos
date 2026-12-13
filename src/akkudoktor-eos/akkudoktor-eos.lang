@@ -1,0 +1,137 @@
+# ============================================================
+# Multilingual file for the Akkudoktor EOS TOS 7 Docker application.
+# File name MUST be: akkudoktor-eos.lang
+# 26 languages per guide 8.5.1. Sections not translated are filled
+# with the English text (allowed by guide 9.2 / 8.5.3).
+# __PUBLISHER__ is replaced by tos_pipeline.py at build time.
+# ============================================================
+
+[zh-cn]
+name = "Akkudoktor EOS"
+auth = "__PUBLISHER__"
+descript = "Akkudoktor EOS 0.4.0 is a home energy optimisation system: it simulates PV generation, battery storage, EV charging, heat pumps and household loads and computes cost-optimised day-ahead plans. The EOSdash web UI (port 19106) offers a setup wizard and plan views; the optimisation API runs inside the same container and is not published. Standalone, EOS is useful for planning and simulation; controlling real devices needs an optional Home Assistant, Node-RED or evcc integration, which is not part of this package. Packaged from the official akkudoktor/eos image (Apache-2.0). Akkudoktor EOS is developed by Akkudoktor-EOS (Dr. Andreas Schmitz); this package is an independent TOS port, not affiliated with or endorsed by the upstream project. It runs as the image's non-root eos user (uid 100). No login is provided and there are no fixed default credentials: use only on a trusted LAN and never expose it to the internet."
+
+[zh-hk]
+name = "Akkudoktor EOS"
+auth = "__PUBLISHER__"
+descript = "Akkudoktor EOS 0.4.0 is a home energy optimisation system: it simulates PV generation, battery storage, EV charging, heat pumps and household loads and computes cost-optimised day-ahead plans. The EOSdash web UI (port 19106) offers a setup wizard and plan views; the optimisation API runs inside the same container and is not published. Standalone, EOS is useful for planning and simulation; controlling real devices needs an optional Home Assistant, Node-RED or evcc integration, which is not part of this package. Packaged from the official akkudoktor/eos image (Apache-2.0). Akkudoktor EOS is developed by Akkudoktor-EOS (Dr. Andreas Schmitz); this package is an independent TOS port, not affiliated with or endorsed by the upstream project. It runs as the image's non-root eos user (uid 100). No login is provided and there are no fixed default credentials: use only on a trusted LAN and never expose it to the internet."
+
+[en-us]
+name = "Akkudoktor EOS"
+auth = "__PUBLISHER__"
+descript = "Akkudoktor EOS 0.4.0 is a home energy optimisation system: it simulates PV generation, battery storage, EV charging, heat pumps and household loads and computes cost-optimised day-ahead plans. The EOSdash web UI (port 19106) offers a setup wizard and plan views; the optimisation API runs inside the same container and is not published. Standalone, EOS is useful for planning and simulation; controlling real devices needs an optional Home Assistant, Node-RED or evcc integration, which is not part of this package. Packaged from the official akkudoktor/eos image (Apache-2.0). Akkudoktor EOS is developed by Akkudoktor-EOS (Dr. Andreas Schmitz); this package is an independent TOS port, not affiliated with or endorsed by the upstream project. It runs as the image's non-root eos user (uid 100). No login is provided and there are no fixed default credentials: use only on a trusted LAN and never expose it to the internet."
+
+[ko-kr]
+name = "Akkudoktor EOS"
+auth = "__PUBLISHER__"
+descript = "Akkudoktor EOS 0.4.0 is a home energy optimisation system: it simulates PV generation, battery storage, EV charging, heat pumps and household loads and computes cost-optimised day-ahead plans. The EOSdash web UI (port 19106) offers a setup wizard and plan views; the optimisation API runs inside the same container and is not published. Standalone, EOS is useful for planning and simulation; controlling real devices needs an optional Home Assistant, Node-RED or evcc integration, which is not part of this package. Packaged from the official akkudoktor/eos image (Apache-2.0). Akkudoktor EOS is developed by Akkudoktor-EOS (Dr. Andreas Schmitz); this package is an independent TOS port, not affiliated with or endorsed by the upstream project. It runs as the image's non-root eos user (uid 100). No login is provided and there are no fixed default credentials: use only on a trusted LAN and never expose it to the internet."
+
+[ja-jp]
+name = "Akkudoktor EOS"
+auth = "__PUBLISHER__"
+descript = "Akkudoktor EOS 0.4.0 is a home energy optimisation system: it simulates PV generation, battery storage, EV charging, heat pumps and household loads and computes cost-optimised day-ahead plans. The EOSdash web UI (port 19106) offers a setup wizard and plan views; the optimisation API runs inside the same container and is not published. Standalone, EOS is useful for planning and simulation; controlling real devices needs an optional Home Assistant, Node-RED or evcc integration, which is not part of this package. Packaged from the official akkudoktor/eos image (Apache-2.0). Akkudoktor EOS is developed by Akkudoktor-EOS (Dr. Andreas Schmitz); this package is an independent TOS port, not affiliated with or endorsed by the upstream project. It runs as the image's non-root eos user (uid 100). No login is provided and there are no fixed default credentials: use only on a trusted LAN and never expose it to the internet."
+
+[de-de]
+name = "Akkudoktor EOS"
+auth = "__PUBLISHER__"
+descript = "Akkudoktor EOS 0.4.0 is a home energy optimisation system: it simulates PV generation, battery storage, EV charging, heat pumps and household loads and computes cost-optimised day-ahead plans. The EOSdash web UI (port 19106) offers a setup wizard and plan views; the optimisation API runs inside the same container and is not published. Standalone, EOS is useful for planning and simulation; controlling real devices needs an optional Home Assistant, Node-RED or evcc integration, which is not part of this package. Packaged from the official akkudoktor/eos image (Apache-2.0). Akkudoktor EOS is developed by Akkudoktor-EOS (Dr. Andreas Schmitz); this package is an independent TOS port, not affiliated with or endorsed by the upstream project. It runs as the image's non-root eos user (uid 100). No login is provided and there are no fixed default credentials: use only on a trusted LAN and never expose it to the internet."
+
+[fr-fr]
+name = "Akkudoktor EOS"
+auth = "__PUBLISHER__"
+descript = "Akkudoktor EOS 0.4.0 is a home energy optimisation system: it simulates PV generation, battery storage, EV charging, heat pumps and household loads and computes cost-optimised day-ahead plans. The EOSdash web UI (port 19106) offers a setup wizard and plan views; the optimisation API runs inside the same container and is not published. Standalone, EOS is useful for planning and simulation; controlling real devices needs an optional Home Assistant, Node-RED or evcc integration, which is not part of this package. Packaged from the official akkudoktor/eos image (Apache-2.0). Akkudoktor EOS is developed by Akkudoktor-EOS (Dr. Andreas Schmitz); this package is an independent TOS port, not affiliated with or endorsed by the upstream project. It runs as the image's non-root eos user (uid 100). No login is provided and there are no fixed default credentials: use only on a trusted LAN and never expose it to the internet."
+
+[it-it]
+name = "Akkudoktor EOS"
+auth = "__PUBLISHER__"
+descript = "Akkudoktor EOS 0.4.0 is a home energy optimisation system: it simulates PV generation, battery storage, EV charging, heat pumps and household loads and computes cost-optimised day-ahead plans. The EOSdash web UI (port 19106) offers a setup wizard and plan views; the optimisation API runs inside the same container and is not published. Standalone, EOS is useful for planning and simulation; controlling real devices needs an optional Home Assistant, Node-RED or evcc integration, which is not part of this package. Packaged from the official akkudoktor/eos image (Apache-2.0). Akkudoktor EOS is developed by Akkudoktor-EOS (Dr. Andreas Schmitz); this package is an independent TOS port, not affiliated with or endorsed by the upstream project. It runs as the image's non-root eos user (uid 100). No login is provided and there are no fixed default credentials: use only on a trusted LAN and never expose it to the internet."
+
+[es-es]
+name = "Akkudoktor EOS"
+auth = "__PUBLISHER__"
+descript = "Akkudoktor EOS 0.4.0 is a home energy optimisation system: it simulates PV generation, battery storage, EV charging, heat pumps and household loads and computes cost-optimised day-ahead plans. The EOSdash web UI (port 19106) offers a setup wizard and plan views; the optimisation API runs inside the same container and is not published. Standalone, EOS is useful for planning and simulation; controlling real devices needs an optional Home Assistant, Node-RED or evcc integration, which is not part of this package. Packaged from the official akkudoktor/eos image (Apache-2.0). Akkudoktor EOS is developed by Akkudoktor-EOS (Dr. Andreas Schmitz); this package is an independent TOS port, not affiliated with or endorsed by the upstream project. It runs as the image's non-root eos user (uid 100). No login is provided and there are no fixed default credentials: use only on a trusted LAN and never expose it to the internet."
+
+[hu-hu]
+name = "Akkudoktor EOS"
+auth = "__PUBLISHER__"
+descript = "Akkudoktor EOS 0.4.0 is a home energy optimisation system: it simulates PV generation, battery storage, EV charging, heat pumps and household loads and computes cost-optimised day-ahead plans. The EOSdash web UI (port 19106) offers a setup wizard and plan views; the optimisation API runs inside the same container and is not published. Standalone, EOS is useful for planning and simulation; controlling real devices needs an optional Home Assistant, Node-RED or evcc integration, which is not part of this package. Packaged from the official akkudoktor/eos image (Apache-2.0). Akkudoktor EOS is developed by Akkudoktor-EOS (Dr. Andreas Schmitz); this package is an independent TOS port, not affiliated with or endorsed by the upstream project. It runs as the image's non-root eos user (uid 100). No login is provided and there are no fixed default credentials: use only on a trusted LAN and never expose it to the internet."
+
+[pl-pl]
+name = "Akkudoktor EOS"
+auth = "__PUBLISHER__"
+descript = "Akkudoktor EOS 0.4.0 is a home energy optimisation system: it simulates PV generation, battery storage, EV charging, heat pumps and household loads and computes cost-optimised day-ahead plans. The EOSdash web UI (port 19106) offers a setup wizard and plan views; the optimisation API runs inside the same container and is not published. Standalone, EOS is useful for planning and simulation; controlling real devices needs an optional Home Assistant, Node-RED or evcc integration, which is not part of this package. Packaged from the official akkudoktor/eos image (Apache-2.0). Akkudoktor EOS is developed by Akkudoktor-EOS (Dr. Andreas Schmitz); this package is an independent TOS port, not affiliated with or endorsed by the upstream project. It runs as the image's non-root eos user (uid 100). No login is provided and there are no fixed default credentials: use only on a trusted LAN and never expose it to the internet."
+
+[tr-tr]
+name = "Akkudoktor EOS"
+auth = "__PUBLISHER__"
+descript = "Akkudoktor EOS 0.4.0 is a home energy optimisation system: it simulates PV generation, battery storage, EV charging, heat pumps and household loads and computes cost-optimised day-ahead plans. The EOSdash web UI (port 19106) offers a setup wizard and plan views; the optimisation API runs inside the same container and is not published. Standalone, EOS is useful for planning and simulation; controlling real devices needs an optional Home Assistant, Node-RED or evcc integration, which is not part of this package. Packaged from the official akkudoktor/eos image (Apache-2.0). Akkudoktor EOS is developed by Akkudoktor-EOS (Dr. Andreas Schmitz); this package is an independent TOS port, not affiliated with or endorsed by the upstream project. It runs as the image's non-root eos user (uid 100). No login is provided and there are no fixed default credentials: use only on a trusted LAN and never expose it to the internet."
+
+[ru-ru]
+name = "Akkudoktor EOS"
+auth = "__PUBLISHER__"
+descript = "Akkudoktor EOS 0.4.0 is a home energy optimisation system: it simulates PV generation, battery storage, EV charging, heat pumps and household loads and computes cost-optimised day-ahead plans. The EOSdash web UI (port 19106) offers a setup wizard and plan views; the optimisation API runs inside the same container and is not published. Standalone, EOS is useful for planning and simulation; controlling real devices needs an optional Home Assistant, Node-RED or evcc integration, which is not part of this package. Packaged from the official akkudoktor/eos image (Apache-2.0). Akkudoktor EOS is developed by Akkudoktor-EOS (Dr. Andreas Schmitz); this package is an independent TOS port, not affiliated with or endorsed by the upstream project. It runs as the image's non-root eos user (uid 100). No login is provided and there are no fixed default credentials: use only on a trusted LAN and never expose it to the internet."
+
+[pt-pt]
+name = "Akkudoktor EOS"
+auth = "__PUBLISHER__"
+descript = "Akkudoktor EOS 0.4.0 is a home energy optimisation system: it simulates PV generation, battery storage, EV charging, heat pumps and household loads and computes cost-optimised day-ahead plans. The EOSdash web UI (port 19106) offers a setup wizard and plan views; the optimisation API runs inside the same container and is not published. Standalone, EOS is useful for planning and simulation; controlling real devices needs an optional Home Assistant, Node-RED or evcc integration, which is not part of this package. Packaged from the official akkudoktor/eos image (Apache-2.0). Akkudoktor EOS is developed by Akkudoktor-EOS (Dr. Andreas Schmitz); this package is an independent TOS port, not affiliated with or endorsed by the upstream project. It runs as the image's non-root eos user (uid 100). No login is provided and there are no fixed default credentials: use only on a trusted LAN and never expose it to the internet."
+
+[cs-cz]
+name = "Akkudoktor EOS"
+auth = "__PUBLISHER__"
+descript = "Akkudoktor EOS 0.4.0 is a home energy optimisation system: it simulates PV generation, battery storage, EV charging, heat pumps and household loads and computes cost-optimised day-ahead plans. The EOSdash web UI (port 19106) offers a setup wizard and plan views; the optimisation API runs inside the same container and is not published. Standalone, EOS is useful for planning and simulation; controlling real devices needs an optional Home Assistant, Node-RED or evcc integration, which is not part of this package. Packaged from the official akkudoktor/eos image (Apache-2.0). Akkudoktor EOS is developed by Akkudoktor-EOS (Dr. Andreas Schmitz); this package is an independent TOS port, not affiliated with or endorsed by the upstream project. It runs as the image's non-root eos user (uid 100). No login is provided and there are no fixed default credentials: use only on a trusted LAN and never expose it to the internet."
+
+[da-dk]
+name = "Akkudoktor EOS"
+auth = "__PUBLISHER__"
+descript = "Akkudoktor EOS 0.4.0 is a home energy optimisation system: it simulates PV generation, battery storage, EV charging, heat pumps and household loads and computes cost-optimised day-ahead plans. The EOSdash web UI (port 19106) offers a setup wizard and plan views; the optimisation API runs inside the same container and is not published. Standalone, EOS is useful for planning and simulation; controlling real devices needs an optional Home Assistant, Node-RED or evcc integration, which is not part of this package. Packaged from the official akkudoktor/eos image (Apache-2.0). Akkudoktor EOS is developed by Akkudoktor-EOS (Dr. Andreas Schmitz); this package is an independent TOS port, not affiliated with or endorsed by the upstream project. It runs as the image's non-root eos user (uid 100). No login is provided and there are no fixed default credentials: use only on a trusted LAN and never expose it to the internet."
+
+[nl-nl]
+name = "Akkudoktor EOS"
+auth = "__PUBLISHER__"
+descript = "Akkudoktor EOS 0.4.0 is a home energy optimisation system: it simulates PV generation, battery storage, EV charging, heat pumps and household loads and computes cost-optimised day-ahead plans. The EOSdash web UI (port 19106) offers a setup wizard and plan views; the optimisation API runs inside the same container and is not published. Standalone, EOS is useful for planning and simulation; controlling real devices needs an optional Home Assistant, Node-RED or evcc integration, which is not part of this package. Packaged from the official akkudoktor/eos image (Apache-2.0). Akkudoktor EOS is developed by Akkudoktor-EOS (Dr. Andreas Schmitz); this package is an independent TOS port, not affiliated with or endorsed by the upstream project. It runs as the image's non-root eos user (uid 100). No login is provided and there are no fixed default credentials: use only on a trusted LAN and never expose it to the internet."
+
+[nb-no]
+name = "Akkudoktor EOS"
+auth = "__PUBLISHER__"
+descript = "Akkudoktor EOS 0.4.0 is a home energy optimisation system: it simulates PV generation, battery storage, EV charging, heat pumps and household loads and computes cost-optimised day-ahead plans. The EOSdash web UI (port 19106) offers a setup wizard and plan views; the optimisation API runs inside the same container and is not published. Standalone, EOS is useful for planning and simulation; controlling real devices needs an optional Home Assistant, Node-RED or evcc integration, which is not part of this package. Packaged from the official akkudoktor/eos image (Apache-2.0). Akkudoktor EOS is developed by Akkudoktor-EOS (Dr. Andreas Schmitz); this package is an independent TOS port, not affiliated with or endorsed by the upstream project. It runs as the image's non-root eos user (uid 100). No login is provided and there are no fixed default credentials: use only on a trusted LAN and never expose it to the internet."
+
+[sv-se]
+name = "Akkudoktor EOS"
+auth = "__PUBLISHER__"
+descript = "Akkudoktor EOS 0.4.0 is a home energy optimisation system: it simulates PV generation, battery storage, EV charging, heat pumps and household loads and computes cost-optimised day-ahead plans. The EOSdash web UI (port 19106) offers a setup wizard and plan views; the optimisation API runs inside the same container and is not published. Standalone, EOS is useful for planning and simulation; controlling real devices needs an optional Home Assistant, Node-RED or evcc integration, which is not part of this package. Packaged from the official akkudoktor/eos image (Apache-2.0). Akkudoktor EOS is developed by Akkudoktor-EOS (Dr. Andreas Schmitz); this package is an independent TOS port, not affiliated with or endorsed by the upstream project. It runs as the image's non-root eos user (uid 100). No login is provided and there are no fixed default credentials: use only on a trusted LAN and never expose it to the internet."
+
+[el-gr]
+name = "Akkudoktor EOS"
+auth = "__PUBLISHER__"
+descript = "Akkudoktor EOS 0.4.0 is a home energy optimisation system: it simulates PV generation, battery storage, EV charging, heat pumps and household loads and computes cost-optimised day-ahead plans. The EOSdash web UI (port 19106) offers a setup wizard and plan views; the optimisation API runs inside the same container and is not published. Standalone, EOS is useful for planning and simulation; controlling real devices needs an optional Home Assistant, Node-RED or evcc integration, which is not part of this package. Packaged from the official akkudoktor/eos image (Apache-2.0). Akkudoktor EOS is developed by Akkudoktor-EOS (Dr. Andreas Schmitz); this package is an independent TOS port, not affiliated with or endorsed by the upstream project. It runs as the image's non-root eos user (uid 100). No login is provided and there are no fixed default credentials: use only on a trusted LAN and never expose it to the internet."
+
+[ro-ro]
+name = "Akkudoktor EOS"
+auth = "__PUBLISHER__"
+descript = "Akkudoktor EOS 0.4.0 is a home energy optimisation system: it simulates PV generation, battery storage, EV charging, heat pumps and household loads and computes cost-optimised day-ahead plans. The EOSdash web UI (port 19106) offers a setup wizard and plan views; the optimisation API runs inside the same container and is not published. Standalone, EOS is useful for planning and simulation; controlling real devices needs an optional Home Assistant, Node-RED or evcc integration, which is not part of this package. Packaged from the official akkudoktor/eos image (Apache-2.0). Akkudoktor EOS is developed by Akkudoktor-EOS (Dr. Andreas Schmitz); this package is an independent TOS port, not affiliated with or endorsed by the upstream project. It runs as the image's non-root eos user (uid 100). No login is provided and there are no fixed default credentials: use only on a trusted LAN and never expose it to the internet."
+
+[th-th]
+name = "Akkudoktor EOS"
+auth = "__PUBLISHER__"
+descript = "Akkudoktor EOS 0.4.0 is a home energy optimisation system: it simulates PV generation, battery storage, EV charging, heat pumps and household loads and computes cost-optimised day-ahead plans. The EOSdash web UI (port 19106) offers a setup wizard and plan views; the optimisation API runs inside the same container and is not published. Standalone, EOS is useful for planning and simulation; controlling real devices needs an optional Home Assistant, Node-RED or evcc integration, which is not part of this package. Packaged from the official akkudoktor/eos image (Apache-2.0). Akkudoktor EOS is developed by Akkudoktor-EOS (Dr. Andreas Schmitz); this package is an independent TOS port, not affiliated with or endorsed by the upstream project. It runs as the image's non-root eos user (uid 100). No login is provided and there are no fixed default credentials: use only on a trusted LAN and never expose it to the internet."
+
+[vi-vn]
+name = "Akkudoktor EOS"
+auth = "__PUBLISHER__"
+descript = "Akkudoktor EOS 0.4.0 is a home energy optimisation system: it simulates PV generation, battery storage, EV charging, heat pumps and household loads and computes cost-optimised day-ahead plans. The EOSdash web UI (port 19106) offers a setup wizard and plan views; the optimisation API runs inside the same container and is not published. Standalone, EOS is useful for planning and simulation; controlling real devices needs an optional Home Assistant, Node-RED or evcc integration, which is not part of this package. Packaged from the official akkudoktor/eos image (Apache-2.0). Akkudoktor EOS is developed by Akkudoktor-EOS (Dr. Andreas Schmitz); this package is an independent TOS port, not affiliated with or endorsed by the upstream project. It runs as the image's non-root eos user (uid 100). No login is provided and there are no fixed default credentials: use only on a trusted LAN and never expose it to the internet."
+
+[id-id]
+name = "Akkudoktor EOS"
+auth = "__PUBLISHER__"
+descript = "Akkudoktor EOS 0.4.0 is a home energy optimisation system: it simulates PV generation, battery storage, EV charging, heat pumps and household loads and computes cost-optimised day-ahead plans. The EOSdash web UI (port 19106) offers a setup wizard and plan views; the optimisation API runs inside the same container and is not published. Standalone, EOS is useful for planning and simulation; controlling real devices needs an optional Home Assistant, Node-RED or evcc integration, which is not part of this package. Packaged from the official akkudoktor/eos image (Apache-2.0). Akkudoktor EOS is developed by Akkudoktor-EOS (Dr. Andreas Schmitz); this package is an independent TOS port, not affiliated with or endorsed by the upstream project. It runs as the image's non-root eos user (uid 100). No login is provided and there are no fixed default credentials: use only on a trusted LAN and never expose it to the internet."
+
+[ar-sa]
+name = "Akkudoktor EOS"
+auth = "__PUBLISHER__"
+descript = "Akkudoktor EOS 0.4.0 is a home energy optimisation system: it simulates PV generation, battery storage, EV charging, heat pumps and household loads and computes cost-optimised day-ahead plans. The EOSdash web UI (port 19106) offers a setup wizard and plan views; the optimisation API runs inside the same container and is not published. Standalone, EOS is useful for planning and simulation; controlling real devices needs an optional Home Assistant, Node-RED or evcc integration, which is not part of this package. Packaged from the official akkudoktor/eos image (Apache-2.0). Akkudoktor EOS is developed by Akkudoktor-EOS (Dr. Andreas Schmitz); this package is an independent TOS port, not affiliated with or endorsed by the upstream project. It runs as the image's non-root eos user (uid 100). No login is provided and there are no fixed default credentials: use only on a trusted LAN and never expose it to the internet."
+
+[he-il]
+name = "Akkudoktor EOS"
+auth = "__PUBLISHER__"
+descript = "Akkudoktor EOS 0.4.0 is a home energy optimisation system: it simulates PV generation, battery storage, EV charging, heat pumps and household loads and computes cost-optimised day-ahead plans. The EOSdash web UI (port 19106) offers a setup wizard and plan views; the optimisation API runs inside the same container and is not published. Standalone, EOS is useful for planning and simulation; controlling real devices needs an optional Home Assistant, Node-RED or evcc integration, which is not part of this package. Packaged from the official akkudoktor/eos image (Apache-2.0). Akkudoktor EOS is developed by Akkudoktor-EOS (Dr. Andreas Schmitz); this package is an independent TOS port, not affiliated with or endorsed by the upstream project. It runs as the image's non-root eos user (uid 100). No login is provided and there are no fixed default credentials: use only on a trusted LAN and never expose it to the internet."

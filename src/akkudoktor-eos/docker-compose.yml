@@ -1,0 +1,42 @@
+version: "3.8"
+
+services:
+  __APP_ID__:
+    image: akkudoktor/eos:0.4.0
+    container_name: __APP_ID__
+    restart: unless-stopped
+    # EOS data (config, plans, measurements, cache) lives in /data.
+    # The image's entrypoint starts as root and drops to the eos user
+    # (uid 100, gid 101); user: 100:101 makes the server run as eos
+    # from the start, so no root process remains (review V1).
+    volumes:
+      - /Volume1/DockerAppData/__APP_ID__/data:/data
+    # Only the EOSdash dashboard (8504) is published. The optimisation
+    # API (8503) stays inside the container: EOSdash calls it on
+    # localhost, so no browser-side call to 8503 exists and one
+    # published port is enough for the full dashboard.
+    ports:
+      - "19106:8504"
+    environment:
+      - TZ=${TZ:-Asia/Shanghai}
+      - EOS_SERVER__HOST=0.0.0.0
+      - EOS_SERVER__PORT=8503
+      - EOS_SERVER__EOSDASH_HOST=0.0.0.0
+      - EOS_SERVER__EOSDASH_PORT=8504
+    # The image's own eos user (uid 100, gid 101; see Dockerfile
+    # adduser --system eos). Running as eos makes the image's
+    # --run_as_user eos privilege drop a no-op.
+    user: "100:101"
+    healthcheck:
+      # The image's own probe: reads the port file the server writes
+      # to /data/cache and GETs /v1/health on localhost.
+      test: ["CMD", "python", "-m", "akkudoktoreos.server.containerhealthcheck"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+      start_period: 60s
+
+x-app-meta:
+  web:
+    port: 19106
+    protocol: http
